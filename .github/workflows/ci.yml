@@ -7,7 +7,7 @@ on:
 
 env:
   # The compiler these sources are built and tested with (keep equal to .cancho-rev). Raising it is a deliberate act.
-  CANCHO_REV: f4ead824f33b291a0ad7620a34a0c1346a7abe4f
+  CANCHO_REV: 431f76288e9bbcfa361f608e1355b55b2de25523
 
 jobs:
   gate:
